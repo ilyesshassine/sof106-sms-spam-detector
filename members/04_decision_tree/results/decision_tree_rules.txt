@@ -1,0 +1,40 @@
+|--- txt <= 0.06
+|   |--- claim <= 0.07
+|   |   |--- mobile <= 0.06
+|   |   |   |--- www <= 0.07
+|   |   |   |   |--- reply <= 0.10
+|   |   |   |   |   |--- truncated branch of depth 54
+|   |   |   |   |--- reply >  0.10
+|   |   |   |   |   |--- truncated branch of depth 10
+|   |   |   |--- www >  0.07
+|   |   |   |   |--- class: 1
+|   |   |--- mobile >  0.06
+|   |   |   |--- ll <= 0.10
+|   |   |   |   |--- left <= 0.10
+|   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- left >  0.10
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- ll >  0.10
+|   |   |   |   |--- class: 0
+|   |--- claim >  0.07
+|   |   |--- class: 1
+|--- txt >  0.06
+|   |--- txt <= 0.20
+|   |   |--- sat <= 0.11
+|   |   |   |--- l8r <= 0.14
+|   |   |   |   |--- class: 1
+|   |   |   |--- l8r >  0.14
+|   |   |   |   |--- class: 0
+|   |   |--- sat >  0.11
+|   |   |   |--- class: 0
+|   |--- txt >  0.20
+|   |   |--- hi <= 0.11
+|   |   |   |--- finish <= 0.13
+|   |   |   |   |--- jade <= 0.21
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- jade >  0.21
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- finish >  0.13
+|   |   |   |   |--- class: 0
+|   |   |--- hi >  0.11
+|   |   |   |--- class: 0
