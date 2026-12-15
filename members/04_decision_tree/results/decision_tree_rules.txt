@@ -1,40 +1,61 @@
-|--- txt <= 0.06
-|   |--- claim <= 0.07
-|   |   |--- mobile <= 0.06
-|   |   |   |--- www <= 0.07
-|   |   |   |   |--- reply <= 0.10
-|   |   |   |   |   |--- truncated branch of depth 54
-|   |   |   |   |--- reply >  0.10
-|   |   |   |   |   |--- truncated branch of depth 10
-|   |   |   |--- www >  0.07
+|--- call <= 0.09
+|   |--- txt <= 0.06
+|   |   |--- www <= 0.07
+|   |   |   |--- free <= 0.08
+|   |   |   |   |--- claim <= 0.07
+|   |   |   |   |   |--- truncated branch of depth 49
+|   |   |   |   |--- claim >  0.07
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- free >  0.08
+|   |   |   |   |--- get <= 0.04
+|   |   |   |   |   |--- truncated branch of depth 7
+|   |   |   |   |--- get >  0.04
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |--- www >  0.07
+|   |   |   |--- place <= 0.09
 |   |   |   |   |--- class: 1
-|   |   |--- mobile >  0.06
-|   |   |   |--- ll <= 0.10
-|   |   |   |   |--- left <= 0.10
-|   |   |   |   |   |--- truncated branch of depth 5
-|   |   |   |   |--- left >  0.10
+|   |   |   |--- place >  0.09
+|   |   |   |   |--- class: 0
+|   |--- txt >  0.06
+|   |   |--- can <= 0.13
+|   |   |   |--- me <= 0.10
+|   |   |   |   |--- sure <= 0.10
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |--- sure >  0.10
 |   |   |   |   |   |--- class: 0
-|   |   |   |--- ll >  0.10
-|   |   |   |   |--- class: 0
-|   |--- claim >  0.07
-|   |   |--- class: 1
-|--- txt >  0.06
-|   |--- txt <= 0.20
-|   |   |--- sat <= 0.11
-|   |   |   |--- l8r <= 0.14
-|   |   |   |   |--- class: 1
-|   |   |   |--- l8r >  0.14
-|   |   |   |   |--- class: 0
-|   |   |--- sat >  0.11
+|   |   |   |--- me >  0.10
+|   |   |   |   |--- send <= 0.07
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- send >  0.07
+|   |   |   |   |   |--- class: 1
+|   |   |--- can >  0.13
 |   |   |   |--- class: 0
-|   |--- txt >  0.20
-|   |   |--- hi <= 0.11
-|   |   |   |--- finish <= 0.13
-|   |   |   |   |--- jade <= 0.21
-|   |   |   |   |   |--- truncated branch of depth 3
-|   |   |   |   |--- jade >  0.21
-|   |   |   |   |   |--- class: 0
-|   |   |   |--- finish >  0.13
+|--- call >  0.09
+|   |--- call <= 0.14
+|   |   |--- me <= 0.03
+|   |   |   |--- my <= 0.09
+|   |   |   |   |--- that <= 0.13
+|   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |--- that >  0.13
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- my >  0.09
 |   |   |   |   |--- class: 0
-|   |   |--- hi >  0.11
+|   |   |--- me >  0.03
+|   |   |   |--- luv <= 0.10
+|   |   |   |   |--- sam <= 0.11
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- sam >  0.11
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- luv >  0.10
+|   |   |   |   |--- class: 1
+|   |--- call >  0.14
+|   |   |--- call <= 0.26
+|   |   |   |--- me <= 0.12
+|   |   |   |   |--- have <= 0.05
+|   |   |   |   |   |--- truncated branch of depth 9
+|   |   |   |   |--- have >  0.05
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- me >  0.12
+|   |   |   |   |--- class: 0
+|   |   |--- call >  0.26
 |   |   |   |--- class: 0

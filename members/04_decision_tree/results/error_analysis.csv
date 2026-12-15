@@ -1,29 +1,35 @@
-dataset_row_index,true_label,predicted_label,message,error_type
-2565,ham,spam,I got a call from a landline number. . . I am asked to come to anna nagar . . . I will go in the afternoon,False Positive (ham -> spam)
-2689,ham,spam,Don't forget who owns you and who's private property you are ... And be my good boy always .. *passionate kiss*,False Positive (ham -> spam)
-2379,ham,spam,K.:)do it at evening da:)urgent:),False Positive (ham -> spam)
-2802,spam,ham,We currently have a message awaiting your collection. To collect your message just call 08718723815.,False Negative (spam -> ham)
-4111,spam,ham,RECPT 1/3. You have ordered a Ringtone. Your order is being processed...,False Negative (spam -> ham)
-3052,spam,ham,"Thanks for your ringtone order, reference number X29. Your mobile will be charged 4.50. Should your tone not arrive please call customer services 09065989180",False Negative (spam -> ham)
-621,spam,ham,Todays Vodafone numbers ending with 4882 are selected to a receive a £350 award. If your number matches call 09064019014 to receive your £350 award.,False Negative (spam -> ham)
-3791,ham,spam,Wot u up 2? Thout u were gonna call me!! Txt bak luv K,False Positive (ham -> spam)
-3514,ham,spam,"Aldrine, rakhesh ex RTM here.pls call.urgent.",False Positive (ham -> spam)
-1786,spam,ham,"FREE NOKIA Or Motorola with upto 12mths 1/2price linerental, 500 FREE x-net mins&100txt/mth FREE B'tooth*. Call Mobileupd8 on 08001950382 or call 2optout/D3WV",False Negative (spam -> ham)
-3212,spam,ham,URGENT! Your Mobile number has been awarded with a £2000 Bonus Caller Prize. Call 09058095201 from land line. Valid 12hrs only,False Negative (spam -> ham)
-5040,spam,ham,Santa Calling! Would your little ones like a call from Santa Xmas eve? Call 09058094583 to book your time.,False Negative (spam -> ham)
-4723,ham,spam,I calls you later. Afternoon onwords mtnl service get problem in south mumbai. I can hear you but you cann't listen me.,False Positive (ham -> spam)
-661,spam,ham,"SMS. ac sun0819 posts HELLO:""You seem cool, wanted to say hi. HI!!!"" Stop? Send STOP to 62468",False Negative (spam -> ham)
-328,spam,ham,Call Germany for only 1 pence per minute! Call from a fixed line via access number 0844 861 85 85. No prepayment. Direct access!,False Negative (spam -> ham)
-1405,spam,ham,As a registered optin subscriber ur draw 4 £100 gift voucher will be entered on receipt of a correct ans to 80062 Whats No1 in the BBC charts,False Negative (spam -> ham)
-1423,spam,ham,Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day 09099726395 Lucy x Calls£1/minMobsmoreLKPOBOX177HP51FL,False Negative (spam -> ham)
-3743,spam,ham,ringtoneking 84484,False Negative (spam -> ham)
-4390,ham,spam,I liked the new mobile,False Positive (ham -> spam)
-511,ham,spam,"That way transport is less problematic than on sat night. By the way, if u want to ask  n  to join my bday, feel free. But need to know definite nos as booking on fri. ",False Positive (ham -> spam)
-805,ham,spam,On the road so cant txt,False Positive (ham -> spam)
-1981,ham,spam,.Please charge my mobile when you get up in morning.,False Positive (ham -> spam)
-3890,spam,ham,"In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)",False Negative (spam -> ham)
-4499,spam,ham,Check Out Choose Your Babe Videos @ sms.shsex.netUN fgkslpoPW fgkslpo,False Negative (spam -> ham)
-4032,ham,spam,Awww dat is sweet! We can think of something to do he he! Have a nice time tonight ill probably txt u later cos im lonely :( xxx.,False Positive (ham -> spam)
-521,spam,ham,You will recieve your tone within the next 24hrs. For Terms and conditions please see Channel U Teletext Pg 750,False Negative (spam -> ham)
-3949,spam,ham,Missed call alert. These numbers called but left no message. 07008009200,False Negative (spam -> ham)
-5096,spam,ham,Marvel Mobile Play the official Ultimate Spider-man game (£4.50) on ur mobile right now. Text SPIDER to 83338 for the game & we ll send u a FREE 8Ball wallpaper,False Negative (spam -> ham)
+dataset_row_index,message,true_label,predicted_label,error_type
+4181,"Lemme know when I can swing by and pick up, I'm free basically any time after 1 all this semester",ham,spam,False Positive
+3607,Let's pool our money together and buy a bunch of lotto tickets. If we win I get &lt;#&gt; % u get &lt;#&gt; %. Deal?,ham,spam,False Positive
+2689,Don't forget who owns you and who's private property you are ... And be my good boy always .. *passionate kiss*,ham,spam,False Positive
+5137,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min Gsex POBOX 2667 WC1N 3XX,spam,ham,False Negative
+521,You will recieve your tone within the next 24hrs. For Terms and conditions please see Channel U Teletext Pg 750,spam,ham,False Negative
+3522,"Plz note: if anyone calling from a mobile Co. &amp; asks u to type # &lt;#&gt;  or # &lt;#&gt; . Do not do so. Disconnect the call,coz it iz an attempt of 'terrorist' to make use of the sim card no. Itz confirmd by nokia n motorola n has been verified by CNN IBN.",ham,spam,False Positive
+3582,URGENT! We are trying to contact you. Last weekends draw shows that you have won a £900 prize GUARANTEED. Call 09061701851. Claim code K61. Valid 12hours only,spam,ham,False Negative
+1611,Hi if ur lookin 4 saucy daytime fun wiv busty married woman Am free all next week Chat now 2 sort time 09099726429 JANINExx Calls£1/minMobsmoreLKPOBOX177HP51FL,spam,ham,False Negative
+1712,How. Its a little difficult but its a simple way to enter this place,ham,spam,False Positive
+1064,You are awarded a SiPix Digital Camera! call 09061221061 from landline. Delivery within 28days. T Cs Box177. M221BP. 2yr warranty. 150ppm. 16 . p p£3.99,spam,ham,False Negative
+1405,As a registered optin subscriber ur draw 4 £100 gift voucher will be entered on receipt of a correct ans to 80062 Whats No1 in the BBC charts,spam,ham,False Negative
+5139,ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800,spam,ham,False Negative
+4869,Someonone you know is trying to contact you via our dating service! To find out who it could be call from your mobile or landline 09064015307 BOX334SK38ch ,spam,ham,False Negative
+3843,We tried to call you re your reply to our sms for a video mobile 750 mins UNLIMITED TEXT + free camcorder Reply of call 08000930705 Now,spam,ham,False Negative
+1423,Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day 09099726395 Lucy x Calls£1/minMobsmoreLKPOBOX177HP51FL,spam,ham,False Negative
+3949,Missed call alert. These numbers called but left no message. 07008009200,spam,ham,False Negative
+2303,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs),spam,ham,False Negative
+4723,I calls you later. Afternoon onwords mtnl service get problem in south mumbai. I can hear you but you cann't listen me.,ham,spam,False Positive
+4499,Check Out Choose Your Babe Videos @ sms.shsex.netUN fgkslpoPW fgkslpo,spam,ham,False Negative
+4748,"Hi Shanil,Rakhesh here.thanks,i have exchanged the uncut diamond stuff.leaving back. Excellent service by Dino and Prem.",ham,spam,False Positive
+3890,"In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)",spam,ham,False Negative
+805,On the road so cant txt,ham,spam,False Positive
+260,Hey I am really horny want to chat or see me naked text hot to 69698 text charged at 150pm to unsubscribe text stop 69698,spam,ham,False Negative
+3895,Please call Amanda with regard to renewing or upgrading your current T-Mobile handset free of charge. Offer ends today. Tel 0845 021 3680 subject to T's and C's,spam,ham,False Negative
+5062,"Latest News! Police station toilet stolen, cops have nothing to go on!",spam,ham,False Negative
+4185,Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min,spam,ham,False Negative
+2987,Oh thats late! Well have a good night and i will give u a call tomorrow. Iam now going to go to sleep night night,ham,spam,False Positive
+4478,Santa calling! Would your little ones like a call from Santa Xmas Eve? Call 09077818151 to book you time. Calls1.50ppm last 3mins 30s T&C www.santacalling.com,spam,ham,False Negative
+3979,Text PASS to 69669 to collect your polyphonic ringtones. Normal gprs charges apply only. Enjoy your tones,spam,ham,False Negative
+3743,ringtoneking 84484,spam,ham,False Negative
+4416,I (Career Tel) have added u as a contact on INDYAROCKS.COM to send FREE SMS. To remove from phonebook - sms NO to  &lt;#&gt;,ham,spam,False Positive
+2642,Burger King - Wanna play footy at a top stadium? Get 2 Burger King before 1st Sept and go Large or Super with Coca-Cola and walk out a winner,spam,ham,False Negative
+4929,Hi missed your Call and my mumHas beendropping red wine all over theplace! what is your adress?,ham,spam,False Positive
+1095,"Bored of speed dating? Try SPEEDCHAT, txt SPEEDCHAT to 80155, if you don't like em txt SWAP and get a new chatter! Chat80155 POBox36504W45WQ 150p/msg rcd 16",spam,ham,False Negative

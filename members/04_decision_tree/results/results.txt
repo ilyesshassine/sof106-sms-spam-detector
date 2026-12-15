@@ -1,14 +1,11 @@
-Selected config: criterion=gini, max_depth=None, ccp_alpha=0.0, class_weight=none
-Tree depth: 58 | Leaves: 123
-Training messages: 4133 | Test messages: 1034
-Train time: 0.3374s | Inference time: 0.022506s
-Accuracy: 97.29%
-
+Depth: 53 | Leaves: 103
+Train: 4135 | Test: 1034
+Accuracy: 96.71%
               precision    recall  f1-score   support
 
-         ham     0.9813    0.9878    0.9845       903
-        spam     0.9120    0.8702    0.8906       131
+         ham     0.9749    0.9878    0.9813       903
+        spam     0.9076    0.8244    0.8640       131
 
-    accuracy                         0.9729      1034
-   macro avg     0.9466    0.9290    0.9376      1034
-weighted avg     0.9725    0.9729    0.9726      1034
+    accuracy                         0.9671      1034
+   macro avg     0.9412    0.9061    0.9226      1034
+weighted avg     0.9663    0.9671    0.9664      1034
