@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import sys
 from pathlib import Path
 
 import joblib
@@ -13,9 +12,7 @@ LABELS = {0: "ham", 1: "spam"}
 
 
 def load_decision_tree_model(model_path: str | Path = DEFAULT_MODEL):
-    """Load the saved TF-IDF + Decision Tree pipeline with data_cleaning on sys.path."""
-    if str(HERE) not in sys.path:
-        sys.path.insert(0, str(HERE))
+    """Load the saved TF-IDF + Decision Tree pipeline."""
     return joblib.load(model_path)
 
 

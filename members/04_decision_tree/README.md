@@ -1,35 +1,75 @@
-# Member 4 — Decision Tree SMS Spam Detector
+# Member 4 - Decision Tree SMS Spam Detector
 
-Self-contained module for **SOF106 Final Assessment** (Member 4).
+## Data and model
 
-## Folder Structure
+Member 1 prepares and cleans the dataset at `data/SMS_Spam_Cleaned.csv`.
+Member 4 loads that CSV directly, without repeating data cleaning. Labels
+are encoded as ham=0 and spam=1. TF-IDF converts the text to numerical
+features inside the model pipeline and is fitted only on training data.
 
-- `data_cleaning.py` — Text normalization (`clean_text`) and deduplicated CSV loader (`load_data`).
-- `decision_tree_spam.py` — Trains, tunes, evaluates, and exports the Decision Tree pipeline and all artifacts.
-- `predict_demo.py` — Importable inference helper (`load_decision_tree_model`, `predict_sms`) for Member 5 & Member 6.
-- `requirements.txt` — Exact tested package versions (`python 3.11`, `scikit-learn==1.9.1`).
-- `../../data/SMS_Spam_Cleaned.csv` — Cleaned SMS dataset (`4,133` train / `1,034` test after deduplication, stratified 80/20 split, `random_state=42`).
-- `results/` — Generated model, metrics, plots, rules, and error log:
-  - `decision_tree_pipeline.pkl` — Best `TfidfVectorizer` + `DecisionTreeClassifier` pipeline (`gini`, `max_depth=None`).
-  - `results.txt` / `metrics.json` — Summary classification report and confusion matrix (`[[892, 11], [17, 114]]`).
-  - `hyperparameter_comparison.csv` — All 9 tested configurations (`gini`/`entropy`, `max_depth`, `ccp_alpha`, `class_weight`).
-  - `decision_tree_rules.txt` — Text rules for the top 4 tree levels.
-  - `decision_tree_structure.png` — Visual tree diagram (top 3 levels).
-  - `confusion_matrix.png` — Test set confusion matrix plot.
-  - `depth_overfitting_curve.png` — Train vs. Test Spam F1 across `max_depth` values.
-  - `error_analysis.csv` — All 28 misclassified test messages (11 False Positives, 17 False Negatives).
+- Dataset: 5,169 messages (4,516 ham, 653 spam).
+- Stratified 80/20 split: 4,135 train / 1,034 test, random_state=42.
+- Default decision tree: Gini, no maximum depth, random_state=42.
 
-## Run Full Pipeline
+## Run
+
+From the repository root:
 
 ```powershell
-cd members/04_decision_tree
-python -m pip install -r requirements.txt
-python decision_tree_spam.py
+python -m pip install -r members/04_decision_tree/requirements.txt
+python members/04_decision_tree/decision_tree_spam.py
+python members/04_decision_tree/predict_demo.py
 ```
 
-Optional single-depth run:
+To try a specific depth:
 
 ```powershell
-python decision_tree_spam.py --max-depth 10
+python members/04_decision_tree/decision_tree_spam.py --max-depth 10
 ```
+
+The script saves the model and its evaluation results to `results/`.
+The default configuration is fixed before comparing test scores: comparisons
+on the test set are exploratory, not independent model-selection results.
+
+## Verified default model results
+
+| Metric | Result |
+|---|---:|
+| Accuracy | 96.71% |
+| Spam precision | 90.76% |
+| Spam recall | 82.44% |
+| Spam F1-score | 86.40% |
+| Tree depth | 53 |
+| Leaves | 103 |
+
+Confusion matrix (rows = actual, columns = predicted):
+
+| | Ham | Spam |
+|---|---:|---:|
+| Ham | 892 | 11 |
+| Spam | 23 | 108 |
+
+The exploratory depth comparison achieved 97.00% at depth 30, but that
+setting was not selected using an independent validation set.
+
+## Files
+
+- `decision_tree_spam.py` - training, depth and hyperparameter comparisons, evaluation.
+- `predict_demo.py` - loads the saved model and predicts a new SMS.
+- `results/depth_accuracy.csv` - depth versus accuracy table (opens in Excel).
+- `results/hyperparameter_comparison.csv` - nine exploratory configurations.
+- `results/confusion_matrix.png`, `decision_tree_structure.png`, `depth_overfitting_curve.png` - report visuals.
+- `results/results.txt`, `metrics.json`, `error_analysis.csv`, `decision_tree_rules.txt` - evaluation artifacts.
+- `results/decision_tree_pipeline.pkl` - trained TF-IDF and Decision Tree model, with no custom cleaning dependency.
+
+The repository root's existing deployed app and models were not changed.
+
+## Deployed model (reported in the final report)
+
+The root application uses the Entropy Decision Tree with maximum depth 20.
+Its verified accuracy is 96.81%, spam precision 92.98%, spam recall 80.92%,
+and spam F1-score 86.53%. Its confusion matrix is [[895, 8], [25, 106]].
+
+- `results/deployed_confusion_matrix.png` is the deployed model's confusion matrix.
+- The depth curve and other training outputs above are from the separate Gini experiment.
 
