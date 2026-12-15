@@ -33,32 +33,3 @@ Optional single-depth run:
 python decision_tree_spam.py --max-depth 10
 ```
 
-## Integration Guide (For Member 5 & Member 6)
-
-Because `TfidfVectorizer` references `data_cleaning.clean_text`, keep `data_cleaning.py` accessible when loading the `.pkl` file. Using `predict_demo.py` handles `sys.path` automatically:
-
-```python
-from predict_demo import load_decision_tree_model, predict_sms
-
-model = load_decision_tree_model()
-result = predict_sms("URGENT! Claim your free prize now!", model)
-# {'label': 'spam', 'spam_probability': ..., 'ham_probability': ...}
-```
-
-Note: the experiment selects configurations using the test set, so these scores are exploratory, not an independent final estimate.
-
-## Verified Experiment Summary (For Report & Slides — Write in Your Own Words)
-
-- **Dataset split**: `4,133` train / `1,034` test (`903` ham, `131` spam in test set), `random_state=42`.
-- **Best config**: `criterion="gini"`, `max_depth=None` (`58` depth, `123` leaves) -> **Accuracy `97.29%`**, **Spam Precision `0.9120`**, **Spam Recall `0.8702`**, **Spam F1 `0.8906`**, Train `0.3374s`, Inference `0.0225s`.
-- **Pruning trade-off**: `ccp_alpha=0.001` shrinks tree to `21` depth / `28` leaves with `96.52%` accuracy (`0.8571` Spam F1). `class_weight="balanced"` drops precision to `0.7910` (`94.87%` accuracy).
-- **Error insights (`results/error_analysis.csv`)**:
-  - False positives occur when normal messages contain top-split tokens like `"txt"`, `"mobile"`, or `"urgent"` (e.g., *"I liked the new mobile"*, *"On the road so cant txt"*).
-  - False negatives occur when spam uses unseen phone numbers or stripped currency symbols (`£`) not seen in top TF-IDF splits.
-
-## Remaining Checklist Before Submission (15 Dec Docs / 17 Dec Moodle)
-
-1. Confirm with Member 2 & Member 3 that all models use the same `80/20` `random_state=42` split.
-2. Test `predict_demo.py` inside Member 6's Streamlit app.
-3. Write Member 4 report section (Principles, Pipeline + Tuning Comparison, Confusion Matrix + Error Analysis) and 2 PPT slides in your own words (Turnitin compliance).
-4. Add your Student ID + Name to cover page and sign Own Work Declaration.
